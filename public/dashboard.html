@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LMS Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top-bar">
+    <h1>Cyber Security LMS</h1>
+    <div class="top-right">
+      <span id="userInfo"></span>
+      <button id="logoutBtn" class="btn-outline">Logout</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- LEFT: Modules & Video -->
+    <section class="main-column">
+      <div class="card">
+        <h2>Learning Modules</h2>
+        <label for="moduleSelect">Select Module / Level:</label>
+        <select id="moduleSelect"></select>
+      </div>
+
+      <div class="card">
+        <div class="module-header">
+          <h2 id="moduleTitle">Module Title</h2>
+          <span class="badge" id="moduleBanner">Banner / Level Info</span>
+        </div>
+        <p id="moduleDesc">Module description will appear here.</p>
+
+        <div class="video-wrapper">
+          <div id="moduleVideo"></div>
+        </div>
+
+        <div class="video-actions">
+          <button id="markWatchedBtn" class="btn-primary" style="display:none;">
+            I have watched this video
+          </button>
+          <button id="goToQuizBtn" class="btn-secondary" style="display:none;">
+            Go to Quiz for this Module
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT: Analytics & Leaderboard -->
+    <aside class="side-column">
+      <div class="card">
+        <h2>📊 Your Analytics</h2>
+        <p><strong>Current Level:</strong> <span id="statLevel">-</span></p>
+        <p><strong>Total Score:</strong> <span id="statScore">-</span></p>
+        <p><strong>Completed Modules:</strong> <span id="statCompleted">-</span></p>
+        <p><strong>Unlocked Modules:</strong> <span id="statUnlocked">-</span></p>
+        <p class="hint">
+          Want AI help? 💡 Click the <strong>message icon</strong> on the Right Corner to open the AI assistant.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>🏆 Leaderboard</h2>
+        <table id="leaderboardTable">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>User</th>
+              <th>Level</th>
+              <th>Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- filled by JS -->
+          </tbody>
+        </table>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="JFpXrCUMTPRWwGWUc9PhO";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>

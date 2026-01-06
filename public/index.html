@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cybersecurity Platform – Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-body">
+  <!-- Intro section with YouTube video -->
+  <div class="intro-video">
+    <h2>Welcome to Cybersecurity Awareness Platform</h2>
+    <p>Watch this short introduction before you start learning.</p>
+    <div class="intro-frame-wrapper">
+      <iframe width="560" height="315"
+              src="https://www.youtube.com/embed/pJYLy6KGxTg?si=WWo4DYUNFYo4BvfR&amp;controls=0"
+              title="Cybersecurity Awareness Introduction"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- Auth box -->
+  <div class="auth-container">
+    <h1>Cybersecurity Platform</h1>
+    <p class="subtitle">AI-Powered Security Awareness Training</p>
+
+    <div class="tabs">
+      <button class="tab-button active" data-tab="login">Login</button>
+      <button class="tab-button" data-tab="register">Register</button>
+    </div>
+
+    <!-- Login tab -->
+    <div id="login" class="tab-content active">
+      <input type="email" id="loginEmail" placeholder="Email Address *" />
+      <input type="password" id="loginPassword" placeholder="Password *" />
+      <button id="loginBtn">Login</button>
+      <p id="loginMsg" class="msg"></p>
+    </div>
+
+    <!-- Register tab -->
+    <div id="register" class="tab-content">
+      <input type="text" id="regName" placeholder="Full Name *" />
+      <input type="email" id="regEmail" placeholder="Email Address *" />
+      <input type="password" id="regPassword" placeholder="Password *" />
+      <small>Password must have 1 capital, 1 digit, 8+ characters.</small>
+      <button id="registerBtn">Register</button>
+      <p id="regMsg" class="msg"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+  
+</body>
+</html>

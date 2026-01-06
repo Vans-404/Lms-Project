@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "email": "admin@example.com",
+    "passwordHash": "$2b$10$aORNryJq0Nn8w80Cy9IG6ufsSHGPUyt/GR8XkvKq/z0dyTBzQgwrK",
+    "role": "admin",
+    "level": 4,
+    "score": 100
+  },
+  {
+    "id": 2,
+    "name": "Vansh",
+    "email": "vanshchavda2005@gmail.com",
+    "passwordHash": "$2b$10$lQRtV.Yz1F4iLlqj3zqAVO5peGBbwDQPKgbxbEOItIpACOnwH0VEi",
+    "role": "user",
+    "level": 2,
+    "score": 2634,
+    "lastModuleId": 2
+  },
+  {
+    "id": 3,
+    "name": "Inimfon Efiok",
+    "email": "inimfonefiok6@gmail.com",
+    "passwordHash": "$2b$10$OiAb25M3OxL1Vkve26wHZevQP/eyS6GtQ585G5PQSOmduuddczvfK",
+    "role": "user",
+    "level": 1,
+    "score": 0,
+    "lastModuleId": 1
+  },
+  {
+    "id": 4,
+    "name": "Vrinda ",
+    "email": "vrindavadhaiya9441@gmail.com",
+    "passwordHash": "$2b$10$ILKjV03P6QqbVKILfiACEOw/8UQuZ/SU2YnOBrOMoKlYiCYLrGO0e",
+    "role": "user",
+    "level": 1,
+    "score": 100,
+    "lastModuleId": 2
+  },
+  {
+    "id": 5,
+    "name": "thoufeek",
+    "email": "thqthq@gmail.com",
+    "passwordHash": "$2b$10$BgF.4aZbCmJDD7S1WbglBepC31K5Prz7s14018S1vdRsQYRi0/13q",
+    "role": "user",
+    "level": 1,
+    "score": 100,
+    "lastModuleId": 2
+  },
+  {
+    "id": 6,
+    "name": "Naruto Uzumaki ",
+    "email": "naruto@ankkiyy.com",
+    "passwordHash": "$2b$10$.M6IdVasEOqUs4AKLPt3BOGJvVIBNdMhODQCXvhVx8/GOW2/iQNDu",
+    "role": "user",
+    "level": 1,
+    "score": 0,
+    "lastModuleId": 1
+  },
+  {
+    "id": 7,
+    "name": "Sarada Uzumaki ",
+    "email": "sarada@ankkiyy.com",
+    "passwordHash": "$2b$10$XkA180Yi5KYKCickDx.WEu4i.VCY.3.MnApShYzoSJMsXxwTLKGz6",
+    "role": "user",
+    "level": 1,
+    "score": 0,
+    "lastModuleId": 1
+  },
+  {
+    "id": 8,
+    "name": "Vrinda Vaidhaiya",
+    "email": "vrindavadhaiya1920@gmail.com",
+    "passwordHash": "$2b$10$jdpBFfzpTplw6kyccNBpA.FxWqtUdLN7QZfKP6s5Addh1PavnMgYe",
+    "role": "user",
+    "level": 1,
+    "score": 100,
+    "lastModuleId": 2
+  }
+]

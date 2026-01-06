@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to Cyber Security",
+    "level": 1,
+    "description": "Basics of cyber security awareness.",
+    "videoUrl": "https://www.youtube.com/embed/rNkSkhqUvLM?si=t_DXC9Rm2pYpKnmC",
+    "banner": "Welcome to Level 1 – Beginner",
+    "quiz": [
+      {
+        "question": "What is phishing?",
+        "options": [
+          "A type of social engineering attack",
+          "A firewall configuration",
+          "An antivirus software",
+          "A backup method"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which is a safe behavior?",
+        "options": [
+          "Clicking any link in email",
+          "Sharing password with friend",
+          "Checking URL before entering credentials",
+          "Ignoring browser warnings"
+        ],
+        "correctIndex": 2
+      }
+    ],
+    "passPercentage": 70
+  },
+  {
+    "id": 2,
+    "title": "🦠 Malware & Cyber Attacks Explained",
+    "level": 2,
+    "description": "In this video, you will learn:\n\n🔍 What is Malware?\n🦠 Types of Malware (Virus, Worm, Trojan, Spyware, Adware, Ransomware)\n⚙️ How malware spreads and infects devices\n🎯 Real-life cyber attack examples (WannaCry, Pegasus, Stuxnet)\n🛡️ How to protect yourself from malware attacks\n🔐 Best prevention practices for individuals & organizations",
+    "videoUrl": "https://www.youtube.com/embed/dg9iADIq9EQ?si=RHhOYru2XMl7g_pB&amp;controls=0",
+    "banner": "Level 2 – Intermediate",
+    "quiz": [
+      {
+        "question": "What is malware?",
+        "options": [
+          "A security software",
+          "A harmful software",
+          "A type of keyboard",
+          "An internet browser"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which one is an example of malware?",
+        "options": [
+          "Virus",
+          "Pen Drive",
+          "Keyboard",
+          "Monitor"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does a computer virus do?",
+        "options": [
+          "Protects the system",
+          "Slows or damages the system",
+          "Increases speed",
+          "Charges the battery"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is ransomware used for?",
+        "options": [
+          "Locking your files for money",
+          "Cleaning your system",
+          "Saving passwords",
+          "Improving WiFi"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which action can cause malware infection?",
+        "options": [
+          "Clicking unknown links",
+          "Using antivirus",
+          "Updating software",
+          "Using strong passwords"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What helps protect against malware?",
+        "options": [
+          "Using antivirus",
+          "Sharing passwords",
+          "Clicking pop-up ads",
+          "Ignoring updates"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which is NOT malware?",
+        "options": [
+          "Trojan",
+          "Worm",
+          "Firewall",
+          "Spyware"
+        ],
+        "correctIndex": 2
+      }
+    ],
+    "passPercentage": 70
+  }
+]

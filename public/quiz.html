@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Module Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top-bar">
+    <h1>Module Quiz</h1>
+    <div class="top-right">
+      <span id="quizUserInfo"></span>
+      <button id="logoutBtn" class="btn-outline">Logout</button>
+    </div>
+  </header>
+
+  <main class="quiz-layout">
+    <section class="card quiz-card">
+      <div class="module-header">
+        <h2 id="quizModuleTitle">Module Title</h2>
+        <span class="badge" id="quizModuleBanner">Level / Tag</span>
+      </div>
+      <p id="quizModuleDesc">Module description will appear here.</p>
+
+      <hr />
+
+      <h3>Quiz</h3>
+      <form id="quizForm"></form>
+
+      <div class="quiz-actions">
+        <button id="submitQuizBtn" class="btn-primary">Submit Quiz</button>
+        <button id="backToDashboardBtn" class="btn-secondary">Back to Dashboard</button>
+      </div>
+
+      <p id="quizResult" class="status-text"></p>
+    </section>
+  </main>
+</body>
+</html>

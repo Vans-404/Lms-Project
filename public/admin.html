@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Panel – CyberSec LMS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+  <h2>Admin Panel – Manage Modules</h2>
+  <button id="logoutBtn">Logout</button>
+</header>
+
+<main class="admin-main">
+  <section class="card">
+    <h3>Create / Edit Module</h3>
+    <input type="text" id="modTitle" placeholder="Title" />
+    <input type="number" id="modLevel" placeholder="Level (1=Beginner, 2=Intermediate...)" />
+    <textarea id="modDesc" placeholder="Description"></textarea>
+    <input type="text" id="modVideoUrl" placeholder="YouTube Embed URL (https://www.youtube.com/embed/...)" />
+    <input type="text" id="modBanner" placeholder="Banner text" />
+    <input type="number" id="modPassPercent" placeholder="Pass % (e.g. 70)" />
+
+    <h4>Quiz (JSON format)</h4>
+    <textarea id="modQuizJson" rows="6"
+      placeholder='[{"question":"Q?","options":["a","b","c","d"],"correctIndex":0}]'></textarea>
+
+    <button id="createModuleBtn">Create Module</button>
+    <p id="adminMsg" class="msg"></p>
+  </section>
+
+  <section class="card">
+    <h3>Existing Modules</h3>
+    <ul id="adminModulesList"></ul>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
